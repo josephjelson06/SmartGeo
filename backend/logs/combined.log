@@ -8934,3 +8934,7 @@
 {"level":"info","message":"📚 API Documentation: http://0.0.0.0:3000/api-docs","timestamp":"2025-09-16 17:48:48:4848"}
 {"level":"info","message":"💾 Database: N/A","timestamp":"2025-09-16 17:48:48:4848"}
 {"level":"info","message":"🔴 Redis: localhost:6379","timestamp":"2025-09-16 17:48:48:4848"}
+{"activity":"Suspicious request pattern detected","details":{"method":"POST","pattern":"/('|(\\-\\-)|(;)|(\\||\\|)|(\\*|\\*))/i","url":"/api/auth/login","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"},"event":"suspicious_activity","ip":"::1","level":"warn","message":"Suspicious activity detected","timestamp":"2025-09-16 18:00:46:046","userId":"anonymous"}
+{"clientIP":"::1","level":"warn","message":"Suspicious activity detected but not blocked (Redis integration pending)","pattern":"/('|(\\-\\-)|(;)|(\\||\\|)|(\\*|\\*))/i","timestamp":"2025-09-16 18:00:46:046","url":"/api/auth/login"}
+{"email":"admin@example.com","event":"login_failure","ip":"::1","level":"warn","message":"Login failed","reason":"User not found","timestamp":"2025-09-16 18:00:46:046","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"}
+{"level":"info","message":"::1 - - [16/Sep/2025:12:30:46 +0000] \"POST /api/auth/login HTTP/1.1\" 401 84 \"http://localhost:3001/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36\"","timestamp":"2025-09-16 18:00:46:046"}
